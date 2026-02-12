@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Font faces - PT Root UI */
+@font-face {
+  font-family: "PT Root UI";
+  src:
+    url("/fonts/pt-root-ui/pt-root-ui_vf.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PT Root UI";
+  src: url("/fonts/pt-root-ui/pt-root-ui_light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PT Root UI";
+  src: url("/fonts/pt-root-ui/pt-root-ui_regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PT Root UI";
+  src: url("/fonts/pt-root-ui/pt-root-ui_medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PT Root UI";
+  src: url("/fonts/pt-root-ui/pt-root-ui_bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* CSS Variables for theme */
+:root {
+  /* Light mode (default) */
+  --bg-primary: #F0F0F2;
+  --bg-secondary: #FCFCFC;
+  --text-primary: #29333F;
+  --text-secondary: #8C9198;
+  --text-tertiary: #AEAEB2;
+  --accent: #5865F2;
+  --accent-secondary: #5856D6;
+  --separator: rgba(60, 60, 67, 0.12);
+  --destructive: #FF3B30;
+  --success: #34C759;
+  --warning: #FF9500;
+}
+
+/* Dark mode */
+.dark {
+  --bg-primary: #000000;
+  --bg-secondary: #1C1C1E;
+  --text-primary: #FFFFFF;
+  --text-secondary: #8E8E93;
+  --text-tertiary: #636366;
+  --separator: #38383A;
+  --destructive: #FF453A;
+  --success: #30D158;
+  --warning: #FF9F0A;
+}
+
+/* Body styles */
+html, body {
+  -webkit-overflow-scrolling: touch;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: "PT Root UI", -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Landing-specific component utilities */
+@layer components {
+  .glass-card {
+    @apply backdrop-blur-xl border border-white/10 bg-white/5 rounded-2xl;
+  }
+
+  .dark .glass-card {
+    @apply bg-white/5 border-white/5;
+  }
+
+  .gradient-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-accent-blue to-accent-purple;
+  }
+
+  .gradient-border {
+    position: relative;
+  }
+
+  .gradient-border::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, rgba(88,101,242,0.5), rgba(0,122,255,0.5));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+  }
+}

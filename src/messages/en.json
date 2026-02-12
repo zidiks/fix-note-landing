@@ -1,0 +1,178 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "pricing": "Pricing",
+    "blog": "Blog",
+    "about": "About"
+  },
+  "hero": {
+    "title": "Turn Telegram into your second brain",
+    "subtitle": "Save messages, voice notes, and forwards. AI organizes everything for you.",
+    "cta": "Open in Telegram",
+    "ctaSecondary": "Learn more"
+  },
+  "features": {
+    "title": "Features",
+    "subtitle": "Everything you need for knowledge management",
+    "voiceToText": {
+      "title": "Voice → Text",
+      "desc": "Whisper automatically transcribes voice messages to text"
+    },
+    "aiSummary": {
+      "title": "AI Summary",
+      "desc": "DeepSeek creates concise summaries for each note"
+    },
+    "search": {
+      "title": "Smart Search",
+      "desc": "Semantic search by meaning, not just keywords"
+    },
+    "sync": {
+      "title": "Notion Sync",
+      "desc": "Two-way synchronization with your knowledge base"
+    },
+    "share": {
+      "title": "Note Sharing",
+      "desc": "Share notes via public links"
+    },
+    "chat": {
+      "title": "AI Chat",
+      "desc": "Ask questions — AI answers based on your notes"
+    }
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "step1": {
+      "title": "Send a message",
+      "desc": "Voice, text, or forward to Telegram bot"
+    },
+    "step2": {
+      "title": "AI processes",
+      "desc": "Automatic transcription and summarization"
+    },
+    "step3": {
+      "title": "Manage knowledge",
+      "desc": "Via Mini App — search, edit, sync"
+    }
+  },
+  "pricing": {
+    "title": "Pricing",
+    "subtitle": "Choose the right plan",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "save": "Save",
+    "free": {
+      "name": "Free",
+      "price": "0",
+      "features": {
+        "notes": "Text notes",
+        "ai": "No AI features",
+        "voice": "No voice notes",
+        "chat": "No AI chat",
+        "sync": "No sync"
+      }
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "350",
+      "priceYearly": "3500",
+      "popular": "Popular",
+      "features": {
+        "summaries": "up to 200 summaries/mo",
+        "voice": "up to 180 min voice/mo",
+        "chat": "Basic AI chat",
+        "sync": "Manual sync"
+      }
+    },
+    "ultra": {
+      "name": "Ultra",
+      "price": "800",
+      "priceYearly": "8000",
+      "features": {
+        "summaries": "Unlimited summaries",
+        "voice": "Unlimited voice",
+        "chat": "Fast AI chat + context",
+        "sync": "Auto-sync"
+      }
+    },
+    "cta": "Start in Telegram",
+    "stars": "Paid with Telegram Stars"
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Tips and updates",
+    "readMore": "Read more",
+    "publishedOn": "Published on",
+    "backToBlog": "← Back to blog"
+  },
+  "about": {
+    "title": "About FixNote",
+    "mission": "Our mission",
+    "missionText": "FixNote was created to turn the habit of saving messages in Telegram into a knowledge management system. Instead of chaos in 'Saved Messages' — structure, search, and an AI assistant.",
+    "faq": "Frequently Asked Questions"
+  },
+  "faq": {
+    "q1": {
+      "q": "What is FixNote?",
+      "a": "FixNote is a Telegram bot and Mini App that turn your messages, voice notes, and forwards into a personal knowledge base with AI search and an intelligent assistant."
+    },
+    "q2": {
+      "q": "How does voice transcription work?",
+      "a": "We use OpenAI's Whisper technology for automatic, highly accurate voice-to-text transcription."
+    },
+    "q3": {
+      "q": "Is my data safe?",
+      "a": "Yes. All notes are stored with encryption, and Notion sync happens through official OAuth."
+    },
+    "q4": {
+      "q": "How does Telegram Stars payment work?",
+      "a": "Telegram Stars is Telegram's internal currency. You buy Stars in the app and pay for subscriptions directly through the bot."
+    },
+    "q5": {
+      "q": "What's the difference between Pro and Ultra?",
+      "a": "Pro is suitable for personal use with AI feature limits. Ultra offers unlimited features and auto-sync — for professionals."
+    },
+    "q6": {
+      "q": "Can I export my notes?",
+      "a": "Yes, all plans support Notion sync, from where you can export data in any format."
+    }
+  },
+  "footer": {
+    "product": "Product",
+    "resources": "Resources",
+    "legal": "Legal",
+    "social": "Social",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "allRightsReserved": "All rights reserved"
+  },
+  "cta": {
+    "banner": {
+      "title": "Start for free in Telegram",
+      "subtitle": "Turn message chaos into a knowledge system",
+      "button": "Open bot"
+    }
+  },
+  "metadata": {
+    "home": {
+      "title": "FixNote — Your Knowledge Base in Telegram",
+      "description": "Turn messages, voice notes, and forwards into a personal knowledge base with AI search and summarization. Telegram bot + Mini App."
+    },
+    "features": {
+      "title": "FixNote Features — AI for Notes in Telegram",
+      "description": "Voice transcription, AI summarization, semantic search, Notion sync, and more."
+    },
+    "pricing": {
+      "title": "FixNote Pricing — Free, Pro, Ultra",
+      "description": "Choose the right plan: from free to unlimited Ultra with auto-sync and fast AI."
+    },
+    "blog": {
+      "title": "FixNote Blog — Knowledge Management Tips",
+      "description": "Best practices, updates, and guides on using FixNote for knowledge management."
+    },
+    "about": {
+      "title": "About FixNote — Mission and FAQ",
+      "description": "Learn more about FixNote, our mission, and answers to common questions."
+    }
+  }
+}
